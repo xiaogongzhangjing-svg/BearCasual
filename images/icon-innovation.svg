@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Innovation/Lightbulb -->
+  <g transform="translate(50, 30)">
+    <!-- Bulb -->
+    <circle cx="0" cy="-5" r="15" fill="none" stroke="#00ff88" stroke-width="2.5"/>
+    <path d="M -10 10 Q -10 15 -8 18 L 8 18 Q 10 15 10 10 Z" fill="none" stroke="#00ff88" stroke-width="2.5"/>
+    
+    <!-- Glow rays -->
+    <g stroke="#00d9ff" stroke-width="2" stroke-linecap="round">
+      <line x1="0" y1="-25" x2="0" y2="-35"/>
+      <line x1="20" y1="-15" x2="28" y2="-23"/>
+      <line x1="25" y1="0" x2="35" y2="0"/>
+      <line x1="20" y1="15" x2="28" y2="23"/>
+      <line x1="-20" y1="-15" x2="-28" y2="-23"/>
+      <line x1="-25" y1="0" x2="-35" y2="0"/>
+      <line x1="-20" y1="15" x2="-28" y2="23"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+# BearCasual Advertising System File (app-ads.txt)
+# This file is placed in the root directory to declare authorized digital sellers for BearCasual applications
+# Last Updated: May 12, 2026
+
+# Platform-specific seller declarations:
+
+# Apple App Store
+platform=iOS
+publisher_id=com.bearcasual.app
+relation=seller
+
+# Google Play Store  
+platform=Android
+publisher_id=com.bearcasual.app
+relation=seller
+
+# Authorized Ad Network Partners
+# Google AdMob
+platform=Google
+publisher_id=pub-bearcasual-admob
+relation=seller
+
+# AppLovin
+platform=AppLovin
+publisher_id=bearcasual-applovin
+relation=seller
+
+# Unity Ads
+platform=UnityAds
+publisher_id=bearcasual-unity
+relation=seller
+
+# Facebook Audience Network
+platform=Facebook
+publisher_id=bearcasual-fb-an
+relation=seller
+
+# For more information about app-ads.txt, visit: https://iabtechlab.com/ads-txt/

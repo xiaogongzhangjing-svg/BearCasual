@@ -1,0 +1,33 @@
+# BearCasual robots.txt
+# SEO optimization for Google Search and other search engines
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /*.json$
+Disallow: /*.xml$
+
+# Crawl delay
+Crawl-delay: 1
+
+# Specific search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Sitemap location for search engines
+Sitemap: https://www.bearcasual.com/sitemap.xml
+Sitemap: https://www.bearcasual.com/sitemap-news.xml
+
+# Comment: BearCasual is committed to best practices in search engine optimization
+# All pages are optimized for mobile devices and comply with Core Web Vitals guidelines
